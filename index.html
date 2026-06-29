@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+<link rel="stylesheet" href="c.css">
+<title>Sidebar (แถบด้านข้าง)</title>
+</head>
+
+
+<body>
+
+
+<div class="sidebar">
+<h2>Sidebar (แถบด้านข้าง)</h2>
+
+
+<div class="y1">
+    <h1>หมวดหมู่</h1>
+    <div class="k1">
+    <div class="h8">
+    <div class="g1">
+    <p>ข่าวล่าสุด</p>
+     </div>
+     <div class="g2">
+    <p>สินค้ายอดนิยม</p>
+   </div>
+   </div>
+   <div class="h9">
+    <div class="g3">
+    <p>ปฏิทิน</p>
+    </div>
+    <div class="g4">
+    <p>ป้ายประชาสัมพันธ์</p>
+    </div>
+    </div>
+    </div>
+</div>
+<ul>
+<li><a ><i class="fas fa-house"></i> ข่าวล่าสุด</a>
+    <div class="o1">
+    <img src="https://www.gamingdose.com/wp-content/uploads/wordpress-popular-posts/326043-featured-300x157.png" >
+    <p>สรุปดราม่า Steam Machine ทำไมโดนสาปหลังแฟน ๆ รอคอยกันมานาน</p>
+   
+    </div >
+    <div class="o2">
+        <img src="https://www.gamingdose.com/wp-content/uploads/2026/06/article-web-cover-2.jpg" >
+    <p>พัฒนาการของ GTA จากเกมขโมยรถธรรมดาสู่ราชาแห่งสื่อบันเทิง</p>
+    </div>
+</li>
+
+
+<li><a ><i class="fas fa-microchip"></i> สินค้ายอดนิยม</a>
+    <img src="https://media-cdn.bnn.in.th/594865/lenovo-notebook-loq-15irx10-83je01e3ta-luna-grey-1.jpg" class="w1">
+    <p1>NOTEBOOK (โน้ตบุ๊ค) <br>LENOVO LOQ 15IRX10 <br>83JE01E3TA (LUNA GREY) (2Y)</p1>
+</li>
+
+
+
+
+<li><a><i class="fas fa-memory"></i>ปฏิทิน</a>
+<label>เลือกวันที่:</label>
+<input id="calendar"
+    type="date"
+    value="2026-06-29"
+    min="2026-01-01"
+    max="2026-12-31"></li>
+
+<li1><a ><i class="w2"></i> ป้ายประชาสัมพันธ์</a>
+    <div class="bb1">
+        <img src="https://steamcdn-a.akamaihd.net/steam/apps/413150/capsule_616x353.jpg" alt="">
+        <div class="f1">
+        <p8>เกมลดราคา</p8>
+        <p11>-40%</p11>
+        <p2>฿189.00</p2>
+        <p3>฿315.00</p3>
+        </div>
+    </div>
+</li1>
+
+
+</div>
+
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+
+<script>
+flatpickr("#calendar", {
+    inline: true,     // แสดงปฏิทินตลอด
+    dateFormat: "Y-m-d",
+    defaultDate: "2026-06-29",
+    minDate: "2026-01-01",
+    maxDate: "2026-12-31"
+});
+</script>
+</body>
+</html>
+
